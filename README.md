@@ -47,10 +47,10 @@
 <br/>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/george-bobby/mcp-modal/pull/3) in [george-bobby/mcp-modal](https://github.com/george-bobby/mcp-modal)
-2. 💪 Opened PR [#3](https://github.com/george-bobby/mcp-modal/pull/3) in [george-bobby/mcp-modal](https://github.com/george-bobby/mcp-modal)
-3. 🎉 Merged PR [#2](https://github.com/george-bobby/mcp-modal/pull/2) in [george-bobby/mcp-modal](https://github.com/george-bobby/mcp-modal)
-4. 💪 Opened PR [#2](https://github.com/george-bobby/mcp-modal/pull/2) in [george-bobby/mcp-modal](https://github.com/george-bobby/mcp-modal)
+1. 💪 Opened PR [#92](https://github.com/george-bobby/bridge/pull/92) in [george-bobby/bridge](https://github.com/george-bobby/bridge)
+2. 💪 Opened PR [#91](https://github.com/george-bobby/bridge/pull/91) in [george-bobby/bridge](https://github.com/george-bobby/bridge)
+3. 🎉 Merged PR [#90](https://github.com/george-bobby/bridge/pull/90) in [george-bobby/bridge](https://github.com/george-bobby/bridge)
+4. 💪 Opened PR [#90](https://github.com/george-bobby/bridge/pull/90) in [george-bobby/bridge](https://github.com/george-bobby/bridge)
 <!--END_SECTION:activity-->
 
 ## 👨‍💻 Tools and Frameworks  
