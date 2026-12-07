@@ -29,11 +29,11 @@
 ## 📝 Recently Read Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Next.js 16.5 and Storybook 11](https://react.statuscode.com/issues/500)
+- [Creating Beveled Corners with “corner-shape”](https://www.joshwcomeau.com/css/bevel-corners/)
 - [My Favourite Black Friday Deals](https://www.joshwcomeau.com/blog/black-friday-2026/)
 - [Ricky Hanlon leaves Meta &lpar;but not React&rpar;](https://react.statuscode.com/issues/499)
 - [Why Next.js has had so many security advisories](https://react.statuscode.com/issues/498)
-- [shadcn&#39;s next thing: UI SDK](https://react.statuscode.com/issues/497)
-- [Redux Toolkit&#39;s road to 3.0](https://react.statuscode.com/issues/496)
 <!-- BLOG-POST-LIST:END -->
 
 ## 📊 View GitHub Stats
