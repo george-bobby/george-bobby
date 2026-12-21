@@ -29,11 +29,11 @@
 ## 📝 Recently Read Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [The most popular React links of 2026](https://react.statuscode.com/issues/502)
 - [The top React tools and launches of 2026](https://react.statuscode.com/issues/501)
 - [Next.js 16.5 and Storybook 11](https://react.statuscode.com/issues/500)
 - [Creating Beveled Corners with “corner-shape”](https://www.joshwcomeau.com/css/bevel-corners/)
 - [My Favourite Black Friday Deals](https://www.joshwcomeau.com/blog/black-friday-2026/)
-- [Ricky Hanlon leaves Meta &lpar;but not React&rpar;](https://react.statuscode.com/issues/499)
 <!-- BLOG-POST-LIST:END -->
 
 ## 📊 View GitHub Stats
