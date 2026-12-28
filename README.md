@@ -47,10 +47,10 @@
 <br/>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#130](https://github.com/george-bobby/bridge/pull/130) in [george-bobby/bridge](https://github.com/george-bobby/bridge)
-2. 💪 Opened PR [#130](https://github.com/george-bobby/bridge/pull/130) in [george-bobby/bridge](https://github.com/george-bobby/bridge)
-3. 🎉 Merged PR [#129](https://github.com/george-bobby/bridge/pull/129) in [george-bobby/bridge](https://github.com/george-bobby/bridge)
-4. 💪 Opened PR [#129](https://github.com/george-bobby/bridge/pull/129) in [george-bobby/bridge](https://github.com/george-bobby/bridge)
+1. 🎉 Merged PR [#164](https://github.com/george-bobby/bridge/pull/164) in [george-bobby/bridge](https://github.com/george-bobby/bridge)
+2. ℹ️ Assigned PR [#164](https://github.com/george-bobby/bridge/pull/164) in [george-bobby/bridge](https://github.com/george-bobby/bridge)
+3. 💪 Opened PR [#164](https://github.com/george-bobby/bridge/pull/164) in [george-bobby/bridge](https://github.com/george-bobby/bridge)
+4. 🎉 Merged PR [#160](https://github.com/george-bobby/bridge/pull/160) in [george-bobby/bridge](https://github.com/george-bobby/bridge)
 <!--END_SECTION:activity-->
 
 ## 👨‍💻 Tools and Frameworks  
